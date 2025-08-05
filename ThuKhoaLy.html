@@ -3,7 +3,7 @@
   <head>
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-    <title>Heart Beat</title>
+    <title>PTMX</title>
 
     <link rel="stylesheet" href="csss/style.css" />
     <style>
@@ -30,12 +30,11 @@
       );
 
       const renderer = new THREE.WebGLRenderer({
-        antialias: true, 
+        antialias: true,
       });
 
       renderer.setClearColor(new THREE.Color("rgb(0,0,0)"));
 
-    
       renderer.setSize(window.innerWidth, window.innerHeight);
       document.body.appendChild(renderer.domElement);
 
@@ -78,7 +77,7 @@
       const geometry = new THREE.BufferGeometry();
 
       const material = new THREE.PointsMaterial({
-        vertexColors: true, 
+        vertexColors: true,
         size: 0.009,
       });
 
